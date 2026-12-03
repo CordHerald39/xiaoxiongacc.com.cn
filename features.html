@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>功能总览 - 小熊加速器 | 智能选路、IEPL 专线、游戏优化、全平台支持</title>
+<meta name="description" content="小熊加速器功能总览：智能自动选路、IEPL 专线骨干、游戏 UDP 优化、流媒体 4K 解锁、按应用分流、Clash 订阅导入、多设备同时在线与无日志隐私策略，逐项说明技术原理与实测数据。">
+<meta name="keywords" content="小熊加速器功能,智能选路,IEPL专线,游戏加速,UDP转发,分流规则,Clash订阅,多设备">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://xiaoxiongacc.com.cn/features.html">
+<meta name="theme-color" content="#070c16">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="小熊加速器">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="功能总览 - 小熊加速器">
+<meta property="og:description" content="智能选路、IEPL 专线、游戏 UDP 优化、4K 流媒体解锁、按应用分流与 Clash 订阅，逐项说明技术原理与实测数据。">
+<meta property="og:url" content="https://xiaoxiongacc.com.cn/features.html">
+<meta property="og:image" content="https://xiaoxiongacc.com.cn/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://xiaoxiongacc.com.cn/assets/img/og-cover.png">
+
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://xiaoxiongacc.com.cn/features.html#webpage",
+      "url": "https://xiaoxiongacc.com.cn/features.html",
+      "name": "功能总览 - 小熊加速器",
+      "description": "智能选路、IEPL 专线骨干、游戏 UDP 优化、4K 流媒体解锁、按应用分流、Clash 订阅导入与无日志隐私策略。",
+      "inLanguage": "zh-CN",
+      "isPartOf": { "@id": "https://xiaoxiongacc.com.cn/#website" },
+      "dateModified": "2026-11-30",
+      "breadcrumb": { "@id": "https://xiaoxiongacc.com.cn/features.html#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://xiaoxiongacc.com.cn/features.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://xiaoxiongacc.com.cn/" },
+        { "@type": "ListItem", "position": 2, "name": "功能总览", "item": "https://xiaoxiongacc.com.cn/features.html" }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "小熊加速器功能列表",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "智能自动选路" },
+        { "@type": "ListItem", "position": 2, "name": "IEPL 专线骨干" },
+        { "@type": "ListItem", "position": 3, "name": "游戏 UDP 优化" },
+        { "@type": "ListItem", "position": 4, "name": "4K 流媒体解锁" },
+        { "@type": "ListItem", "position": 5, "name": "按应用分流" },
+        { "@type": "ListItem", "position": 6, "name": "多设备同时在线" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img src="assets/img/icon-192.png" alt="小熊加速器 Logo" width="34" height="34">
+      <span>小熊加速器<small>Xiaoxiong Acc</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
+    <ul class="nav-links" id="primary-nav">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="features.html" aria-current="page">功能</a></li>
+      <li><a href="pricing.html">价格</a></li>
+      <li><a href="download.html">下载</a></li>
+      <li><a href="blog/index.html">教程</a></li>
+      <li><a href="faq.html">常见问题</a></li>
+    </ul>
+    <div class="nav-cta"><a class="btn btn-primary btn-sm" href="download.html">免费试用</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="breadcrumb wrap" aria-label="面包屑导航">
+    <ol>
+      <li><a href="index.html">首页</a></li>
+      <li aria-current="page">功能总览</li>
+    </ol>
+  </nav>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">功能总览</span>
+        <h1 style="font-size:clamp(30px,4.4vw,48px)">把「加速」拆开做扎实的六件事</h1>
+        <p>加速器的差别不在口号，而在物理线路、调度算法与客户端细节。下面每一项都给出可验证的实现方式与实测口径，不用形容词代替数据。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span>
+          <h2 style="font-size:22px">智能自动选路</h2>
+          <p>点击连接时，客户端向全部已下发节点并发发出 200ms 的探测包，采集 RTT、抖动与丢包三个指标，按权重公式 <code>score = RTT×0.6 + 抖动×0.25 + 丢包×0.15</code> 排序，取前 3 名做二次握手验证，最终落到真正可用的最优节点。</p>
+          <p>探测结果每 30 秒刷新一次，网络环境变化（切换 Wi-Fi、插拔网线、休眠唤醒）会立即触发重测，不需要手动断开重连。</p>
+        </article>
+
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="18" cy="18" r="2"/></svg></span>
+          <h2 style="font-size:22px">IEPL 专线骨干</h2>
+          <p>核心线路使用国际以太网专线（IEPL）点到点直连，不经过公共互联网的拥塞段，因此晚高峰不会出现公网常见的「白天正常、晚上卡死」。骨干链路与接入链路分离，任一环节异常可独立切换。</p>
+          <p>晚高峰 20:00–24:00 保留 40% 以上带宽冗余，单节点承载不超过设计容量的 60%，避免超售导致的降速。</p>
+        </article>
+
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 3 3 4-6 6 8"/><path d="M3 21h18"/></svg></span>
+          <h2 style="font-size:22px">游戏 UDP 优化</h2>
+          <p>对 FPS 与 MOBA 类游戏的 UDP 小包做聚合与前向纠错（FEC），在 1%–3% 丢包的公网环境下把有效丢包压到 0.2% 以下。亚服、日服、韩服、美服、欧服各自独立出口，避免跨区绕行。</p>
+          <p>实测口径：华东家宽 500Mbps，直连亚服 180ms，加速后 52ms–68ms；日服直连 118ms，加速后 32ms。</p>
+        </article>
+
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M10 10l5 2-5 2z"/></svg></span>
+          <h2 style="font-size:22px">4K 流媒体解锁</h2>
+          <p>流媒体专用节点采用原生住宅 IP 段，降低平台风控识别概率。支持 4K HDR 播放所需的稳定 25Mbps 以上单流带宽，并提供独立的「流媒体」节点分组，与游戏节点隔离，互不抢占带宽。</p>
+          <p>节点每 6 小时做一次可用性巡检，失效节点自动下线并推送替换节点，客户端无需手动更换。</p>
+        </article>
+
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg></span>
+          <h2 style="font-size:22px">按应用分流</h2>
+          <p>可以只让指定程序走加速通道，其余流量保持直连。分流规则支持进程名、域名后缀、IP 段与 GeoIP 四种匹配方式，规则顺序可拖动调整，命中即停止匹配。</p>
+          <p>内置常用规则集（游戏、流媒体、开发工具、办公协作），也可以直接导入 Clash YAML 规则片段，高级用户可完全接管路由表。</p>
+        </article>
+
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+          <h2 style="font-size:22px">多设备与订阅导入</h2>
+          <p>一个账号默认 5 台设备同时在线，两年付方案可提升到 8 台。除原生客户端外，提供标准 Clash 与 Sing-Box 订阅链接，可直接导入软路由（OpenWrt / iKuai）、电视盒子与 NAS。</p>
+          <p>订阅链接支持定时自动更新，节点变更无需手动操作。详见 <a href="blog/clash-subscription-guide.html">Clash 订阅配置教程</a>。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">技术参数</span>
+        <h2>把规格写清楚</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>参数以 2026 年 11 月当前版本 v3.8.2 为准，后续升级以客户端内公告为准。</caption>
+          <thead>
+            <tr><th scope="col">项目</th><th scope="col">规格</th><th scope="col">说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>加密协议</td><td>WireGuard / Trojan / Hysteria2</td><td>按节点类型自动匹配，无需手动选择</td></tr>
+            <tr><td>出口带宽</td><td class="num">1.2 Tbps</td><td>全球节点总上行容量</td></tr>
+            <tr><td>单设备峰值</td><td class="num">1 Gbps</td><td>受本地宽带上限约束</td></tr>
+            <tr><td>节点数量</td><td class="num">300+</td><td>覆盖 28 个国家和地区</td></tr>
+            <tr><td>并发设备</td><td class="num">5 / 8</td><td>年付 5 台，两年付 8 台</td></tr>
+            <tr><td>协议支持</td><td>TCP / UDP / ICMP</td><td>UDP 全转发，游戏与语音通话可用</td></tr>
+            <tr><td>客户端占用</td><td class="num">&lt; 60 MB</td><td>常驻内存，低配设备友好</td></tr>
+            <tr><td>故障切换</td><td class="num">3 秒</td><td>节点异常自动切换备用线路</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="section-head"><h2>下一步</h2></div>
+      <div class="grid grid-3">
+        <a class="card" href="pricing.html" style="text-decoration:none;color:inherit">
+          <h3>查看价格方案 →</h3>
+          <p>月付、年付、两年付三档，年付折算每月 9.9 元起。</p>
+        </a>
+        <a class="card" href="download.html" style="text-decoration:none;color:inherit">
+          <h3>下载客户端 →</h3>
+          <p>Windows、macOS、Android、iOS 四个平台，附校验值。</p>
+        </a>
+        <a class="card" href="faq.html" style="text-decoration:none;color:inherit">
+          <h3>常见问题 →</h3>
+          <p>安装失败、连接不上、速度慢等 18 个高频问题。</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>功能说得再多，不如自己试一次</h2>
+        <p>注册即赠 3 天不限流量试用，不需要绑定支付方式。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="download.html">下载客户端</a>
+          <a class="btn btn-ghost" href="pricing.html">查看价格</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/img/icon-192.png" alt="小熊加速器 Logo" width="34" height="34">
+          <span>小熊加速器<small>Xiaoxiong Acc</small></span>
+        </a>
+        <p>面向游戏、流媒体与跨境办公的智能网络加速服务。全球 300+ 节点，一键连接，全天候稳定。</p>
+      </div>
+      <div class="foot-col">
+        <p class="foot-heading">产品</p>
+        <ul>
+          <li><a href="features.html">功能总览</a></li>
+          <li><a href="pricing.html">价格方案</a></li>
+          <li><a href="download.html">客户端下载</a></li>
+          <li><a href="faq.html">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <p class="foot-heading">教程</p>
+        <ul>
+          <li><a href="blog/how-to-reduce-game-latency.html">降低游戏延迟</a></li>
+          <li><a href="blog/how-to-choose-accelerator.html">加速器选购</a></li>
+          <li><a href="blog/clash-subscription-guide.html">Clash 订阅配置</a></li>
+          <li><a href="blog/index.html">全部教程</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <p class="foot-heading">关于</p>
+        <ul>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="contact.html">联系方式</a></li>
+          <li><a href="privacy.html">隐私政策</a></li>
+          <li><a href="terms.html">服务条款</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© <span data-year>2026</span> 小熊加速器 Xiaoxiong Accelerator. 保留所有权利。</p>
+      <nav aria-label="页脚导航">
+        <a href="sitemap.xml">站点地图</a>
+        <a href="privacy.html">隐私政策</a>
+        <a href="terms.html">服务条款</a>
+        <a href="contact.html">联系客服</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="返回页面顶部">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/popup.js" defer></script>
+</body>
+</html>

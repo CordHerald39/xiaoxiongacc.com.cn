@@ -1,0 +1,25 @@
+{
+  "name": "小熊加速器",
+  "short_name": "小熊加速",
+  "description": "小熊加速器官网：全球 300+ 高速节点，游戏延迟低至 18ms，4K 流媒体秒开，全平台客户端免费下载。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070c16",
+  "theme_color": "#070c16",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    { "src": "/assets/img/favicon-64.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "客户端下载", "short_name": "下载", "url": "/download.html", "icons": [{ "src": "/assets/img/icon-192.png", "sizes": "192x192" }] },
+    { "name": "价格方案", "short_name": "价格", "url": "/pricing.html", "icons": [{ "src": "/assets/img/icon-192.png", "sizes": "192x192" }] },
+    { "name": "常见问题", "short_name": "FAQ", "url": "/faq.html", "icons": [{ "src": "/assets/img/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

@@ -1,0 +1,31 @@
+# robots.txt — 小熊加速器 xiaoxiongacc.com.cn
+# 允许全部爬虫正常抓取
+User-agent: *
+Allow: /
+
+# 明确不允许索引的路径（保留抓取以便发现链接）
+Disallow: /*?token=
+
+# 静态资源参数化 URL 无 SEO 价值，避免重复内容
+Disallow: /*?utm_
+Disallow: /*?from=
+Disallow: /*?ref=
+
+# 广告落地页由广告主自管，无需搜索引擎收录
+Disallow: /go/
+
+# 常见爬虫（显式放行，兼容性更好）
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# 站点地图
+Sitemap: https://xiaoxiongacc.com.cn/sitemap.xml

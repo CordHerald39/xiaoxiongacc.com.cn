@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>常见问题 FAQ - 小熊加速器 | 安装、连接、速度与退款问题解答</title>
+<meta name="description" content="小熊加速器常见问题解答：客户端安装失败怎么办、连接不上如何排查、速度慢的原因、退款政策、多设备限制、Windows 防火墙拦截等 18 个高频问题的具体处理步骤。">
+<meta name="keywords" content="小熊加速器FAQ,加速器常见问题,加速器连不上,加速器速度慢,加速器退款">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://xiaoxiongacc.com.cn/faq.html">
+<meta name="theme-color" content="#070c16">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="小熊加速器">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="常见问题 FAQ - 小熊加速器">
+<meta property="og:description" content="安装失败、连接不上、速度慢怎么办？18 个高频问题的具体排查步骤。">
+<meta property="og:url" content="https://xiaoxiongacc.com.cn/faq.html">
+<meta property="og:image" content="https://xiaoxiongacc.com.cn/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://xiaoxiongacc.com.cn/assets/img/og-cover.png">
+
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://xiaoxiongacc.com.cn/faq.html#webpage",
+      "url": "https://xiaoxiongacc.com.cn/faq.html",
+      "name": "常见问题 FAQ - 小熊加速器",
+      "inLanguage": "zh-CN",
+      "isPartOf": { "@id": "https://xiaoxiongacc.com.cn/#website" },
+      "dateModified": "2026-11-30",
+      "breadcrumb": { "@id": "https://xiaoxiongacc.com.cn/faq.html#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://xiaoxiongacc.com.cn/faq.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://xiaoxiongacc.com.cn/" },
+        { "@type": "ListItem", "position": 2, "name": "常见问题", "item": "https://xiaoxiongacc.com.cn/faq.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://xiaoxiongacc.com.cn/faq.html#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "小熊加速器是免费的吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "注册账号即可获得 3 天不限流量的免费试用，试用结束后可选择按月、按年或按两年订阅。试用期结束不会自动扣费，也不需要绑定支付方式。" } },
+        { "@type": "Question", "name": "支持哪些设备和系统？",
+          "acceptedAnswer": { "@type": "Answer", "text": "支持 Windows 10 及以上、macOS 12 及以上、Android 8.0 及以上、iOS 14 及以上，并提供 Clash 与 Sing-Box 订阅链接用于路由器、软路由和电视盒子。" } },
+        { "@type": "Question", "name": "安装时提示未知发布者怎么办？",
+          "acceptedAnswer": { "@type": "Answer", "text": "官网提供的安装包均已使用代码签名证书签名。若系统仍提示未知发布者，通常是从第三方页面下载的文件。请从本站下载页重新获取，并在下载后用页面提供的 SHA-256 值校验。" } },
+        { "@type": "Question", "name": "Windows 防火墙拦截怎么办？",
+          "acceptedAnswer": { "@type": "Answer", "text": "首次连接时在防火墙弹窗中勾选「专用网络」与「公用网络」并允许。如果误点了取消，可到 Windows 安全中心的「允许应用通过防火墙」中手动添加小熊加速器，或以管理员身份重新安装一次。" } },
+        { "@type": "Question", "name": "连接状态一直显示「连接中」？",
+          "acceptedAnswer": { "@type": "Answer", "text": "先切换到其他节点尝试。若全部节点均连接中，通常是本地网络拦截了 UDP 流量，此时在设置中把传输协议切换为 TCP，或关闭「UDP 加速」后重连。" } },
+        { "@type": "Question", "name": "延迟数字跳动很大正常吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "延迟值每 3 秒刷新一次，Wi-Fi 环境下的正常波动范围是 ±15ms。持续高于 200ms 通常说明当前节点已拥塞，客户端会自动切换，也可以手动选择邻近地区的节点。" } },
+        { "@type": "Question", "name": "速度反而比不加速还慢？",
+          "acceptedAnswer": { "@type": "Answer", "text": "常见原因有三种：一是本地带宽本身不足，跨节点传输会额外占用带宽；二是选择了距离过远的节点，物理时延成为瓶颈；三是本地运营商到该节点出口的路由质量差。建议切换到香港、日本等邻近节点后重测。" } },
+        { "@type": "Question", "name": "可以同时在几台设备上使用？",
+          "acceptedAnswer": { "@type": "Answer", "text": "月付方案 3 台、年付方案 5 台、两年付方案 8 台同时在线。超出后最早登录的设备会被挤下线，重新登录即可恢复。" } },
+        { "@type": "Question", "name": "订阅链接可以在路由器上用吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以。登录后在控制台的「订阅」页获取 Clash 或 Sing-Box 链接，导入 OpenWrt、iKuai、软路由或电视盒子即可全屋加速。具体步骤见 Clash 订阅配置教程。" } },
+        { "@type": "Question", "name": "会记录我访问的网站吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不会。小熊加速器采用无日志策略，仅保留计费与在线设备数所需的连接元数据，不记录访问的域名、URL 与具体内容。" } },
+        { "@type": "Question", "name": "晚高峰会不会掉速？",
+          "acceptedAnswer": { "@type": "Answer", "text": "核心线路采用 IEPL 专线并保留 40% 以上晚高峰冗余，同时部署自动故障切换，单节点异常 3 秒内切换到备用线路。" } },
+        { "@type": "Question", "name": "订阅到期后数据会丢失吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不会。到期后加速功能暂停，账号数据与自定义规则保留 90 天，续费后立即恢复原设置。" } },
+        { "@type": "Question", "name": "可以退款吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "首次购买 7 天内且累计使用流量低于 5GB，可申请全额退款；超出该条件按剩余天数比例折算，原路退回一般 1–3 个工作日到账。" } },
+        { "@type": "Question", "name": "支持哪些支付方式？",
+          "acceptedAnswer": { "@type": "Answer", "text": "支持支付宝、微信支付、银联卡与 USDT。企业采购可开具增值税发票。" } },
+        { "@type": "Question", "name": "能解锁海外流媒体吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "提供流媒体专用节点分组，采用原生住宅 IP 段，支持 4K HDR 播放所需的稳定 25Mbps 以上单流带宽，与游戏节点隔离互不抢占。" } },
+        { "@type": "Question", "name": "账号可以多人共享吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以，但受同时在线设备数限制。多人长期共用建议选择两年付方案，并将并发设备数提升到 8 台。" } },
+        { "@type": "Question", "name": "手机和电脑可以用同一个账号吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以，同一账号可在手机、电脑、平板同时登录，在线数量计入方案的并发设备上限。" } },
+        { "@type": "Question", "name": "客户端占用资源多吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "Windows 客户端常驻内存低于 60MB，空闲时 CPU 占用低于 1%，低配笔记本与老旧设备可正常使用。" } },
+        { "@type": "Question", "name": "卸载客户端后账号还在吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "在。账号与订阅状态保存在服务端，卸载客户端不会影响订阅，重新安装后用原账号登录即可恢复全部设置。" } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img src="assets/img/icon-192.png" alt="小熊加速器 Logo" width="34" height="34">
+      <span>小熊加速器<small>Xiaoxiong Acc</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
+    <ul class="nav-links" id="primary-nav">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="features.html">功能</a></li>
+      <li><a href="pricing.html">价格</a></li>
+      <li><a href="download.html">下载</a></li>
+      <li><a href="blog/index.html">教程</a></li>
+      <li><a href="faq.html" aria-current="page">常见问题</a></li>
+    </ul>
+    <div class="nav-cta"><a class="btn btn-primary btn-sm" href="download.html">免费试用</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="breadcrumb wrap" aria-label="面包屑导航">
+    <ol>
+      <li><a href="index.html">首页</a></li>
+      <li aria-current="page">常见问题</li>
+    </ol>
+  </nav>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">FAQ</span>
+        <h1 style="font-size:clamp(30px,4.4vw,48px)">常见问题与排查步骤</h1>
+        <p>把 18 个被问得最多的问题整理在这里，答案都写成可以直接照做的步骤。没找到答案可以直接 <a href="contact.html">联系客服</a>。</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>小熊加速器是免费的吗？</summary>
+          <div class="faq-body"><p>注册账号即可获得 <strong>3 天不限流量的免费试用</strong>，试用结束后可选择按月、按年或按两年订阅。试用期结束<strong>不会自动扣费</strong>，也不需要绑定支付方式。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>支持哪些设备和系统？</summary>
+          <div class="faq-body"><p>支持 Windows 10 及以上、macOS 12 及以上、Android 8.0 及以上、iOS 14 及以上，并提供 Clash 与 Sing-Box 订阅链接用于路由器、软路由和电视盒子。详见 <a href="download.html">下载页</a>。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>安装时提示「未知发布者」怎么办？</summary>
+          <div class="faq-body"><p>官网提供的安装包均已使用代码签名证书签名。若系统仍提示未知发布者，通常是从第三方页面下载的文件。请从本站 <a href="download.html">下载页</a>重新获取，并在下载后用页面提供的 SHA-256 值校验。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>Windows 防火墙拦截怎么办？</summary>
+          <div class="faq-body"><p>首次连接时在防火墙弹窗中勾选「专用网络」与「公用网络」并允许。如果误点了取消：打开「Windows 安全中心 → 允许应用通过防火墙 → 更改设置」，手动添加小熊加速器；或直接以管理员身份重新安装一次，程序会自动写入规则。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>连接状态一直显示「连接中」？</summary>
+          <div class="faq-body"><p>先切换到其他节点尝试。若全部节点都停在连接中，通常是本地网络或运营商拦截了 UDP 流量：在客户端 <code>设置 → 高级 → 传输协议</code> 中切换为 TCP，或关闭「UDP 加速」后重连。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>延迟数字跳动很大正常吗？</summary>
+          <div class="faq-body"><p>延迟值每 3 秒刷新一次，Wi-Fi 环境下的正常波动范围是 ±15ms。持续高于 200ms 通常说明当前节点已拥塞，客户端会自动切换，也可以手动选择邻近地区的节点。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>速度反而比不加速还慢？</summary>
+          <div class="faq-body"><p>常见原因有三种：<br>1. 本地带宽本身不足，跨节点传输会额外占用带宽；<br>2. 选择了距离过远的节点，物理时延成为瓶颈；<br>3. 本地运营商到该节点出口的路由质量差。<br>建议切换到香港、日本等邻近节点后重测，必要时对比直连与加速的测速结果。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>可以同时在几台设备上使用？</summary>
+          <div class="faq-body"><p>月付方案 3 台、年付方案 5 台、两年付方案 8 台同时在线。超出后最早登录的设备会被挤下线，重新登录即可恢复。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>订阅链接可以在路由器上用吗？</summary>
+          <div class="faq-body"><p>可以。登录后在控制台的「订阅」页获取 Clash 或 Sing-Box 链接，导入 OpenWrt、iKuai、软路由或电视盒子即可全屋加速。具体步骤见 <a href="blog/clash-subscription-guide.html">Clash 订阅配置教程</a>。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>会记录我访问的网站吗？</summary>
+          <div class="faq-body"><p>不会。小熊加速器采用无日志策略，仅保留计费与在线设备数所需的连接元数据（连接时间、流量总量），不记录访问的域名、URL 与具体内容。详见 <a href="privacy.html">隐私政策</a>。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>晚高峰会不会掉速？</summary>
+          <div class="faq-body"><p>核心线路采用 IEPL 专线并保留 40% 以上晚高峰冗余，同时部署自动故障切换，单节点异常 3 秒内切换到备用线路。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>订阅到期后数据会丢失吗？</summary>
+          <div class="faq-body"><p>不会。到期后加速功能暂停，账号数据与自定义规则保留 90 天，续费后立即恢复原设置。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>可以退款吗？</summary>
+          <div class="faq-body"><p>首次购买 7 天内且累计使用流量低于 5GB，可申请全额退款；超出该条件按剩余天数比例折算，原路退回一般 1–3 个工作日到账。详见 <a href="terms.html">服务条款</a>。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>支持哪些支付方式？</summary>
+          <div class="faq-body"><p>支持支付宝、微信支付、银联卡与 USDT。企业采购可开具增值税发票，详见 <a href="contact.html">联系方式</a>。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>能解锁海外流媒体吗？</summary>
+          <div class="faq-body"><p>提供流媒体专用节点分组，采用原生住宅 IP 段，支持 4K HDR 播放所需的稳定 25Mbps 以上单流带宽，与游戏节点隔离互不抢占。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>账号可以多人共享吗？</summary>
+          <div class="faq-body"><p>可以，但受同时在线设备数限制。多人长期共用建议选择两年付方案，将并发设备数提升到 8 台。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>手机和电脑可以用同一个账号吗？</summary>
+          <div class="faq-body"><p>可以，同一账号可在手机、电脑、平板同时登录，在线数量计入方案的并发设备上限。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>客户端占用资源多吗？</summary>
+          <div class="faq-body"><p>Windows 客户端常驻内存低于 60MB，空闲时 CPU 占用低于 1%，低配笔记本与老旧设备可正常使用。</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>卸载客户端后账号还在吗？</summary>
+          <div class="faq-body"><p>在。账号与订阅状态保存在服务端，卸载客户端不会影响订阅，重新安装后用原账号登录即可恢复全部设置。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>还没解决？</h2>
+        <p>提供节点名称、系统版本和报错截图，工单平均 12 分钟响应，年付用户支持远程协助排查。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="contact.html">联系客服</a>
+          <a class="btn btn-ghost" href="download.html">下载客户端</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/img/icon-192.png" alt="小熊加速器 Logo" width="34" height="34">
+          <span>小熊加速器<small>Xiaoxiong Acc</small></span>
+        </a>
+        <p>面向游戏、流媒体与跨境办公的智能网络加速服务。全球 300+ 节点，一键连接，全天候稳定。</p>
+      </div>
+      <div class="foot-col">
+        <p class="foot-heading">产品</p>
+        <ul>
+          <li><a href="features.html">功能总览</a></li>
+          <li><a href="pricing.html">价格方案</a></li>
+          <li><a href="download.html">客户端下载</a></li>
+          <li><a href="faq.html">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <p class="foot-heading">教程</p>
+        <ul>
+          <li><a href="blog/how-to-reduce-game-latency.html">降低游戏延迟</a></li>
+          <li><a href="blog/how-to-choose-accelerator.html">加速器选购</a></li>
+          <li><a href="blog/clash-subscription-guide.html">Clash 订阅配置</a></li>
+          <li><a href="blog/index.html">全部教程</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <p class="foot-heading">关于</p>
+        <ul>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="contact.html">联系方式</a></li>
+          <li><a href="privacy.html">隐私政策</a></li>
+          <li><a href="terms.html">服务条款</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© <span data-year>2026</span> 小熊加速器 Xiaoxiong Accelerator. 保留所有权利。</p>
+      <nav aria-label="页脚导航">
+        <a href="sitemap.xml">站点地图</a>
+        <a href="privacy.html">隐私政策</a>
+        <a href="terms.html">服务条款</a>
+        <a href="contact.html">联系客服</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="返回页面顶部">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/popup.js" defer></script>
+</body>
+</html>
